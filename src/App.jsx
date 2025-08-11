@@ -8,7 +8,7 @@ const App = () => {
   const [error, setError] = useState("");
 
   const fetchWeather = async (location) => {
-    const apiKey = "ab056b9b90d64af3ab2123112240910"; // Weather API key
+    const apiKey = ""; // Weather API key
     const url = `https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${location}`;
 
     try {
